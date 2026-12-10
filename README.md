@@ -263,6 +263,8 @@ etc.
 
 - [Docopt](https://github.com/docopt/docopt) / [Docopt-NG](https://github.com/jazzband/docopt-ng) : Pythonic command line arguments parser, that will make you smile. docopt parses command-line arguments based on a help message. Don't write parser code: a good help message already has all the necessary information in it.
 
+- [flexablelib](https://github.com/Opus-Perpetuus/flexablelib) : Dependency-free terminal tables for Python (54 border styles, ANSI colours, cell merges, decimal alignment, CSV/Markdown/HTML/Excel/LaTeX I/O). Its optional packages build interactive terminal apps with keyboard focus, key bindings, dialogs, forms and 80+ components.
+
 - [jsonargparse](https://jsonargparse.readthedocs.io/) : Implement minimal boilerplate CLIs derived from type hints and parse from command line, config files and environment variables.
 
 - [Plac](https://github.com/ialbert/plac) : Generate command line parameters from function signatures.
