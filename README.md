@@ -265,6 +265,8 @@ etc.
 
 - [jsonargparse](https://jsonargparse.readthedocs.io/) : Implement minimal boilerplate CLIs derived from type hints and parse from command line, config files and environment variables.
 
+- [Milo](https://github.com/lbliii/milo-cli) : Define a typed Python function once and expose it as a command and an MCP tool.
+
 - [Plac](https://github.com/ialbert/plac) : Generate command line parameters from function signatures.
 
 - [Python-Fire](https://github.com/google/python-fire) : Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object.
