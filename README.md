@@ -12,6 +12,7 @@
 - [Awesome-cli-framework](#awesome-cli-framework)
     - [Contents](#contents)
     - [Bash/Shell](#bashshell)
+    - [Blood](#blood)
     - [Crystal](#crystal)
     - [C++](#c)
     - [Dart](#dart)
@@ -54,6 +55,10 @@
 - [Bashly](https://github.com/DannyBen/bashly) : A command line application (written in Ruby) that lets you generate feature-rich bash command line tools. Bashly lets you focus on your specific code, without worrying about command line argument parsing, usage texts, error messages and other functions that are usually handled by a framework in any other programming language.
 
 - [gum](https://github.com/charmbracelet/gum) : A tool for glamorous shell scripts 🎀 (written in go).
+
+## [Blood](https://blood-lang.org/)
+
+- [aorte](https://github.com/elcoosp/aorte) : The CLI experience layer for Blood — docs, completions, config provenance and a 45 ns zero-allocation argv scanner.
 
 ## [Crystal](https://crystal-lang.org/)
 
